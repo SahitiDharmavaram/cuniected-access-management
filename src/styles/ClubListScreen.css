@@ -1,0 +1,114 @@
+.club-list-screen {
+    flex: 1;
+    background: #ffffff;
+    overflow-y: auto;
+    padding: 0 16px 80px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Top icons */
+.top-icons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+    padding-top: 8px;
+}
+
+.icon-square,
+.icon-circle {
+    border: none;
+    background: transparent;
+    font-size: 20px;
+    cursor: pointer;
+    color: #94b7ff;
+}
+
+.title {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 700;
+    color: #9CCCEF;
+    margin-bottom: 12px;
+}
+
+/* Scroll area */
+.clubs-scroll {
+    flex: 1;
+    overflow-y: auto;
+    padding-right: 4px;
+}
+
+/* Club card */
+.club-card {
+    background: #9CCCEF;
+    border-radius: 18px;
+    padding: 12px 10px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+    color: #ffffff;
+}
+
+.club-left {
+    margin-right: 10px;
+}
+
+.club-logo-img {
+    width: 70px;
+    height: 70px;
+    border-radius: 16px;
+    object-fit: cover;
+    background: white;
+}
+
+.club-middle {
+    flex: 1;
+    min-width: 0;
+}
+
+.club-name {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.club-tagline {
+    font-size: 12px;
+    line-height: 1.3;
+    margin-bottom: 4px;
+    font-weight: 400;
+}
+
+.club-meetings {
+    font-size: 10px;
+    opacity: 0.9;
+    font-weight: 400;
+}
+
+/* Right side icons */
+.club-right {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-left: 6px;
+}
+
+.star-button,
+.small-icon {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 18px;
+    margin: 2px 0;
+    color: #ffffff;
+}
+
+.star-button.starred {
+    color: #000000;
+}
+
+.small-icon {
+    font-size: 16px;
+}
